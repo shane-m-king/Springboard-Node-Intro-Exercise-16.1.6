@@ -1,0 +1,29 @@
+{
+  "name": "node-intro-exercise-16.1.6",
+  "version": "1.0.0",
+  "description": "Baby's first npm init",
+  "keywords": [
+    "intro",
+    "npm",
+    "init",
+    "node"
+  ],
+  "homepage": "https://github.com/shane-m-king/Springboard-Node-Intro-Exercise-16.1.6#readme",
+  "bugs": {
+    "url": "https://github.com/shane-m-king/Springboard-Node-Intro-Exercise-16.1.6/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shane-m-king/Springboard-Node-Intro-Exercise-16.1.6.git"
+  },
+  "license": "ISC",
+  "author": "Shane King",
+  "type": "commonjs",
+  "main": "step1.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.12.1"
+  }
+}
